@@ -434,6 +434,7 @@ Do not add macOS-specific checks that require Python 3.9.6. Python 3.9.6 is only
 - Keep retries, budgets, and validation explicit.
 - Preserve schema validation around model outputs.
 - Avoid broad claims in docs unless they are backed by committed verification artifacts.
+- Generated local reports (for example, output written under `/tmp` or another local path) are not committed by default. Do not commit them unless a maintainer asks for them, and check that they contain no secrets, private data, raw provider responses, or unsupported claims.
 
 ## Community expectations
 
