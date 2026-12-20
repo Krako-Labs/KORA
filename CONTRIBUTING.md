@@ -417,6 +417,10 @@ If you reference current benchmark evidence, use only this bounded claim:
 
 Public docs should use relative repo paths. Do not include machine-local absolute paths, private notes, or machine-specific setup details.
 
+## Generated local reports
+
+Commands such as benchmark runs, doctor checks, and report generators can write files into the repository tree. Do not commit those generated local reports or raw run outputs. Before `git add .`, check `git status` and remove or leave out anything you generated locally. Routine benchmark output belongs in `/tmp` or another ignored path, and raw benchmark JSON is governed by [docs/reports/benchmark_artifact_policy.md](docs/reports/benchmark_artifact_policy.md). Commit a generated summary only when it is intentionally selected as reviewed evidence.
+
 ## Python requirement changes
 
 Python compatibility changes must follow `pyproject.toml` and the public setup docs. KORA's packaged support is Python 3.11 or newer unless `pyproject.toml` is changed through a reviewed compatibility task.
